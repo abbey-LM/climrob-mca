@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "climrob-mca: spatial MCA of climate robustness"
+abstract: "R code for a spatial multi-criteria analysis (weighted linear combination) of climate robustness, used for the Aa catchment (the Netherlands) under alternative land-use futures."
+authors:
+  - family-names: Marcotte
+    given-names: Abbey L.
+    affiliation: "Netherlands Institute of Ecology (NIOO-KNAW)"
+    # orcid: "https://orcid.org/0000-0003-4149-3473"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/abbey-LM/climrob-mca"
+keywords:
+  - multi-criteria analysis
+  - climate robustness
+  - land use
+  - catchment
+  - R
